@@ -1,0 +1,1 @@
+Todos os Direitos Reservados aos alunos da FATEC @2026
